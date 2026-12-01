@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /exit.html
+
+Sitemap: https://chillstik.com/sitemap.xml
