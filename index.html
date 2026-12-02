@@ -2,498 +2,339 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chillstik — Collection 01 · Heated tobacco, quietly presented</title>
-<meta name="description" content="Chillstik is an adult-only (21+) showcase of five heated tobacco profiles. Product descriptions reserved. Contact chillstik@gmail.com.">
-<link rel="canonical" href="https://chillstik.com/">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#F4F0E8">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Chillstik">
-<meta property="og:title" content="Chillstik — Collection 01">
-<meta property="og:description" content="Five profiles, one quiet ritual. Adult-only (21+) showcase of heated tobacco.">
-<meta property="og:url" content="https://chillstik.com/">
-<meta property="og:image" content="https://chillstik.com/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHILLSTIK — Japan-sourced TEREA / IQOS ILUMA wholesale</title>
+<meta name="description" content="CHILLSTIK supplies TEREA heated tobacco sticks and IQOS ILUMA devices to international wholesalers, sourced by our Tokyo team and shipped from Japan.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="favicon.svg">
-
-<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
-<link href="https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>
-  /* 已通过 21+ 验证的访客，直接进站，避免门页闪现 */
-  try {
-    var t = parseInt(localStorage.getItem('chillstik_age_ok_v1'), 10);
-    if (t && (Date.now() - t) / 86400000 < 30) {
-      document.documentElement.classList.add('age-ok');
-    }
-  } catch (e) {}
-</script>
 </head>
+<body>
 
-<body class="is-gated">
+<div class="announce"><b>WHOLESALE ONLY</b><i>·</i><span>21+ ADULT</span><i class="hide-sm">·</i><span class="hide-sm">JAPAN DIRECT PROCUREMENT</span><i class="hide-sm">·</i><span class="hide-sm">WORLDWIDE SHIPPING</span></div>
 
-<a class="skip-link" href="#main">Skip to content</a>
-
-<!-- ============ 21+ AGE GATE ============ -->
-<div class="gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle" aria-describedby="gateDesc">
-  <div class="gate__inner">
-    <div class="gate__brand">
-      <span class="gate__wordmark">CHILLSTIK</span>
-      <span class="gate__rule"></span>
-      <span class="eyebrow">Adult access only</span>
-    </div>
-
-    <div class="gate__body">
-      <h1 class="gate__title" id="gateTitle">You must be<br><em>21 or older</em><br>to enter.</h1>
-
-      <p class="gate__desc" id="gateDesc">
-        This website contains information about tobacco and nicotine products.
-        Nicotine is an addictive chemical. Nothing here is intended for anyone under 21,
-        for pregnant or nursing women, or for people with heart conditions.
-      </p>
-
-      <div class="gate__actions">
-        <button class="btn btn--solid" id="gateEnter" type="button">I am 21 or older</button>
-        <a class="btn btn--ghost" href="exit.html" rel="nofollow">Exit</a>
-      </div>
-
-      <p class="gate__fine">
-        By entering you confirm you are of legal age in your jurisdiction, that you accept
-        our terms of access, and that you will not share this site with anyone under 21.
-        Your answer is stored locally on this device for 30 days.
-      </p>
-    </div>
-
-    <div class="gate__foot">
-      <span>21+</span>
-      <span>Nicotine is addictive</span>
-      <span>No online sales at this time</span>
-    </div>
-  </div>
-</div>
-
-<!-- ============ HEADER ============ -->
-<header class="head" id="head">
-  <a class="head__brand" href="#top" aria-label="Chillstik — home">
-    <span class="head__mark">CHILLSTIK</span>
-    <span class="head__sub">Est. 2026</span>
-  </a>
-
-  <nav class="head__nav" id="nav" aria-label="Main">
-    <a href="#collection">Collection</a>
-    <a href="#house">House</a>
-    <a href="#order">Order</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <div class="head__side">
-    <span class="chip chip--age" title="21 and over only">21+</span>
-    <a class="chip chip--soon" href="#order">Shop — soon</a>
-    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-      <span></span><span></span>
-    </button>
+<header class="header">
+  <div class="header-in">
+    <a class="brand" href="index.html">CHILLSTIK<em>.</em></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="devices.html">Devices</a>
+      <a href="#wholesale">Wholesale</a>
+      <a href="#shipping">Shipping</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a class="btn desk" data-wa="Hi, I would like the TEREA wholesale price list." href="https://wa.me/819012345678">WhatsApp us <span class="arrow">→</span></a>
   </div>
 </header>
 
-<main id="main">
-
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
-    <div class="hero__grid">
-      <div class="hero__copy">
-        <span class="eyebrow reveal">Collection 01 — five profiles</span>
-
-        <h1 class="hero__title reveal">
-          Five sticks.<br>
-          One <em>quiet</em><br>
-          ritual.
-        </h1>
-
-        <p class="hero__lede reveal">
-          Chillstik is a small house for heated tobacco. Nothing loud, nothing hurried —
-          five profiles photographed exactly as they arrive, with the words to follow.
-        </p>
-
-        <div class="hero__actions reveal">
-          <a class="btn btn--solid" href="#collection">View the collection</a>
-          <a class="link-arrow" href="#house">Read the house note <span>→</span></a>
-        </div>
-
-        <dl class="hero__stats reveal">
-          <div><dt>Profiles</dt><dd>05</dd></div>
-          <div><dt>Access</dt><dd>21+</dd></div>
-          <div><dt>Orders</dt><dd>Soon</dd></div>
-        </dl>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">IQOS product service provider · Japan procurement team</div>
+      <h1 class="display">Sourced in Japan.<br>Supplied worldwide.</h1>
+      <p class="lead">
+        CHILLSTIK is a B2B supplier of heated tobacco products for international wholesalers.
+        Our team is based in Japan and covers the full TEREA flavour range and IQOS ILUMA devices —
+        dispatched from our Tokyo warehouse, with carton wholesale, mixed orders and drop-shipping.
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="collection.html">Browse in-stock SKUs <span class="arrow">→</span></a>
+        <a class="btn ghost" data-wa="Hi, please send me the TEREA wholesale price list." href="https://wa.me/819012345678">Get wholesale pricing</a>
       </div>
-
-      <figure class="hero__media reveal">
-        <img src="collection.jpg" alt="The five Chillstik profiles laid out together" width="1873" height="2027" fetchpriority="high">
-        <figcaption>
-          <span>Collection 01</span>
-          <span>Mint · Purple · Blue · Bronze · Green</span>
-        </figcaption>
-      </figure>
+      <div class="hero-stats">
+        <div><b>20+</b><small>Japan flavours</small></div>
+        <div><b>48h</b><small>Dispatch</small></div>
+        <div><b>5</b><small>In-stock SKUs</small></div>
+        <div><b>1 ct</b><small>Minimum order</small></div>
+      </div>
     </div>
-  </section>
-
-  <!-- ============ TICKER ============ -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker__track">
-      <span>Adult access 21+</span><span class="dot">·</span>
-      <span>Nicotine is an addictive chemical</span><span class="dot">·</span>
-      <span>Online ordering reserved</span><span class="dot">·</span>
-      <span>chillstik@gmail.com</span><span class="dot">·</span>
-      <span>Adult access 21+</span><span class="dot">·</span>
-      <span>Nicotine is an addictive chemical</span><span class="dot">·</span>
-      <span>Online ordering reserved</span><span class="dot">·</span>
-      <span>chillstik@gmail.com</span><span class="dot">·</span>
-      <span>Adult access 21+</span><span class="dot">·</span>
-      <span>Nicotine is an addictive chemical</span><span class="dot">·</span>
-      <span>Online ordering reserved</span><span class="dot">·</span>
-      <span>chillstik@gmail.com</span><span class="dot">·</span>
+    <div class="hero-media reveal">
+      <span class="tag">Collection 01</span>
+      <img src="hero-collection.jpg" alt="TEREA range with IQOS ILUMA devices">
+      <div class="cap"><span>TEREA® for IQOS ILUMA™</span><span>Japan Domestic Edition</span></div>
     </div>
   </div>
+</section>
 
-  <!-- ============ COLLECTION ============ -->
-  <section class="section collection" id="collection">
-    <div class="section__head">
-      <span class="eyebrow">02 — The collection</span>
-      <div class="section__head-row">
-        <h2 class="h2">Photographed as<br>they arrive.</h2>
-        <p class="section__note">
-          Five packs, five temperaments. The photography is final; the descriptions
-          are intentionally left blank for the house to write — the space below each
-          pack is reserved for copy, not for filler.
-        </p>
-      </div>
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div><b>Japan direct sourcing</b><small>Tokyo-based team buying through local channels</small></div>
+    <div><b>Authenticity &amp; batch records</b><small>Purchase receipts kept, inspection supported</small></div>
+    <div><b>Global logistics</b><small>DHL / FedEx / dedicated lines, tracked end to end</small></div>
+    <div><b>Wholesale pricing</b><small>Retail prices are reference only, quoted per order</small></div>
+  </div>
+</section>
+
+<section class="section" id="stock">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="idx">01</div>
+      <h2 class="display">In stock · 5 SKUs</h2>
+      <a class="more" href="collection.html">View all SKUs (20+) →</a>
     </div>
+    <p class="sec-sub reveal">Five flavours currently held in our Japan warehouse. Minimum order one carton, mixed cartons accepted. Remaining flavours are listed as “restocking · pre-order” on the full SKU page.</p>
 
-    <div class="p-grid">
-
-      <!-- No.01 MINT -->
-      <article class="p-card" style="--accent:#4E9E93; --accent-soft:#DDEBE7">
-        <div class="p-media">
-          <img src="product-mint.jpg" alt="Chillstik No. 01 — mint pack" width="1600" height="1200" loading="lazy">
-          <span class="p-dot" aria-hidden="true"></span>
+    <div class="grid-products">
+      <a class="card reveal" href="product.html?sku=regular">
+        <div class="card-media"><img src="carton-regular.jpg" alt="TEREA Regular"><span class="badge">IN STOCK</span></div>
+        <div class="card-body">
+          <h3>Regular</h3><div class="cn">Original blend</div>
+          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
         </div>
-        <div class="p-body">
-          <div class="p-top">
-            <span class="p-no">No. 01</span>
-            <span class="p-tag">Reserved</span>
-          </div>
-          <h3 class="p-name">Mint</h3>
-          <!-- ▼ 产品说明留白：文案写在此处 ▼ -->
-          <div class="p-desc" data-blank="Description — reserved for house copy"></div>
-          <div class="p-foot"><span>Heated tobacco</span><span>21+</span></div>
+      </a>
+      <a class="card reveal" href="product.html?sku=mint">
+        <div class="card-media"><img src="carton-mint.jpg" alt="TEREA Mint"><span class="badge">IN STOCK</span></div>
+        <div class="card-body">
+          <h3>Mint</h3><div class="cn">Cool peppermint</div>
+          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
         </div>
-      </article>
-
-      <!-- No.02 PURPLE -->
-      <article class="p-card" style="--accent:#6D5CA3; --accent-soft:#E4DFF0">
-        <div class="p-media">
-          <img src="product-purple.jpg" alt="Chillstik profile No. 02, purple pack for IQOS ILUMA" width="1600" height="1200" loading="lazy">
-          <span class="p-dot" aria-hidden="true"></span>
+      </a>
+      <a class="card reveal" href="product.html?sku=yellow">
+        <div class="card-media"><img src="carton-yellow.jpg" alt="TEREA Yellow Menthol"><span class="badge">IN STOCK</span></div>
+        <div class="card-body">
+          <h3>Yellow Menthol</h3><div class="cn">Lemon menthol</div>
+          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
         </div>
-        <div class="p-body">
-          <div class="p-top">
-            <span class="p-no">No. 02</span>
-            <span class="p-tag">Reserved</span>
-          </div>
-          <h3 class="p-name">Purple</h3>
-          <!-- ▼ 产品说明留白：文案写在此处 ▼ -->
-          <div class="p-desc" data-blank="Description — reserved for house copy"></div>
-          <div class="p-foot"><span>Heated tobacco</span><span>21+</span></div>
+      </a>
+      <a class="card reveal" href="product.html?sku=tropical">
+        <div class="card-media"><img src="carton-tropical.jpg" alt="TEREA Tropical Menthol"><span class="badge">IN STOCK</span></div>
+        <div class="card-body">
+          <h3>Tropical Menthol</h3><div class="cn">Mango &amp; passion fruit</div>
+          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
         </div>
-      </article>
-
-      <!-- No.03 BLUE -->
-      <article class="p-card" style="--accent:#2F6BA4; --accent-soft:#DCE6F0">
-        <div class="p-media">
-          <img src="product-blue.jpg" alt="Chillstik profile No. 03, blue pack for IQOS ILUMA" width="1600" height="1200" loading="lazy">
-          <span class="p-dot" aria-hidden="true"></span>
+      </a>
+      <a class="card reveal" href="product.html?sku=purple">
+        <div class="card-media"><img src="carton-purple.jpg" alt="TEREA Purple Menthol"><span class="badge">IN STOCK</span></div>
+        <div class="card-body">
+          <h3>Purple Menthol</h3><div class="cn">Grape &amp; berry</div>
+          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
         </div>
-        <div class="p-body">
-          <div class="p-top">
-            <span class="p-no">No. 03</span>
-            <span class="p-tag">Reserved</span>
-          </div>
-          <h3 class="p-name">Blue</h3>
-          <!-- ▼ 产品说明留白：文案写在此处 ▼ -->
-          <div class="p-desc" data-blank="Description — reserved for house copy"></div>
-          <div class="p-foot"><span>Heated tobacco</span><span>21+</span></div>
-        </div>
-      </article>
-
-      <!-- No.04 BRONZE -->
-      <article class="p-card" style="--accent:#AD6E3C; --accent-soft:#EFE5D9">
-        <div class="p-media">
-          <img src="product-bronze.jpg" alt="Chillstik profile No. 04, bronze pack for IQOS ILUMA" width="1600" height="1200" loading="lazy">
-          <span class="p-dot" aria-hidden="true"></span>
-        </div>
-        <div class="p-body">
-          <div class="p-top">
-            <span class="p-no">No. 04</span>
-            <span class="p-tag">Reserved</span>
-          </div>
-          <h3 class="p-name">Bronze</h3>
-          <!-- ▼ 产品说明留白：文案写在此处 ▼ -->
-          <div class="p-desc" data-blank="Description — reserved for house copy"></div>
-          <div class="p-foot"><span>Heated tobacco</span><span>21+</span></div>
-        </div>
-      </article>
-
-      <!-- No.05 GREEN -->
-      <article class="p-card" style="--accent:#5B8C3C; --accent-soft:#E4EDDA">
-        <div class="p-media">
-          <img src="product-green.jpg" alt="Chillstik profile No. 05, green pack for IQOS ILUMA" width="1600" height="1200" loading="lazy">
-          <span class="p-dot" aria-hidden="true"></span>
-        </div>
-        <div class="p-body">
-          <div class="p-top">
-            <span class="p-no">No. 05</span>
-            <span class="p-tag">Reserved</span>
-          </div>
-          <h3 class="p-name">Green</h3>
-          <!-- ▼ 产品说明留白：文案写在此处 ▼ -->
-          <div class="p-desc" data-blank="Description — reserved for house copy"></div>
-          <div class="p-foot"><span>Heated tobacco</span><span>21+</span></div>
-        </div>
-      </article>
-
-      <!-- 收尾占位卡：引导联系 -->
-      <article class="p-card p-card--note">
-        <div class="p-note">
-          <span class="eyebrow">A sixth?</span>
-          <h3>New profiles<br>arrive quietly.</h3>
-          <p>Ask about availability, wholesale, or a profile you haven't seen here.</p>
-          <a class="link-arrow" href="#contact">Write to the house <span>→</span></a>
-        </div>
-      </article>
-
+      </a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ HOUSE ============ -->
-  <section class="section house" id="house">
-    <div class="house__grid">
-      <div class="house__copy">
-        <span class="eyebrow">03 — The house</span>
-        <h2 class="h2">A quieter<br>way to <em>carry</em><br>a habit.</h2>
-        <p>
-          Chillstik began with a simple observation: the objects people actually care about
-          are rarely the loudest ones. A pack that sits flat in a pocket, a profile that
-          doesn't announce itself, a ritual measured in minutes rather than hours.
-        </p>
-        <p>
-          We keep the catalogue small on purpose. Five profiles, photographed once, presented
-          without claims we can't stand behind. What follows each pack is a page left open —
-          a description we'd rather write carefully than fill with adjectives.
-        </p>
-        <p class="house__sig">— Chillstik, 2026</p>
-      </div>
-
-      <aside class="house__side">
-        <div class="fact">
-          <span class="fact__k">Catalogue</span>
-          <span class="fact__v">05 profiles</span>
-        </div>
-        <div class="fact">
-          <span class="fact__k">Access</span>
-          <span class="fact__v">21 and over only</span>
-        </div>
-        <div class="fact">
-          <span class="fact__k">Ordering</span>
-          <span class="fact__v">Reserved — email in the meantime</span>
-        </div>
-        <div class="fact">
-          <span class="fact__k">Domain</span>
-          <span class="fact__v">chillstik.com</span>
-        </div>
-
-        <p class="house__quote">“Five things shown properly,<br>rather than fifty shown quickly.”</p>
-      </aside>
+<section class="section" id="devices">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="idx">02</div>
+      <h2 class="display">Devices · 3 models</h2>
+      <a class="more" href="devices.html">Device details →</a>
     </div>
-  </section>
-
-  <!-- ============ ORDER / PAYMENT MODULE ============ -->
-  <section class="section module" id="order">
-    <div class="section__head">
-      <span class="eyebrow">04 — Commerce</span>
-      <div class="section__head-row">
-        <h2 class="h2">The checkout<br>is <em>reserved</em>.</h2>
-        <p class="section__note">
-          This site is a showcase today, a store tomorrow. The commerce layer sits behind
-          a switch: a WooCommerce storefront with age-verified checkout can be wired in
-          without touching the layout you see here.
-        </p>
-      </div>
+    <p class="sec-sub reveal">Devices and sticks work as one system. These three are our core line and can be bundled with TEREA cartons.</p>
+    <div class="grid-devices">
+      <article class="device reveal">
+        <div class="device-media"><img src="device-prime.jpg" alt="IQOS ILUMA i PRIME"></div>
+        <div class="device-body">
+          <div class="eyebrow">ILUMA i PRIME</div>
+          <h3 class="display">All-in-one flagship</h3>
+          <p>One-piece body with touch display and a full-day battery. Built for premium and gift buyers.</p>
+          <div class="device-spec"><div>Form<b>All-in-one</b></div><div>Compatible<b>TEREA full range</b></div></div>
+        </div>
+      </article>
+      <article class="device reveal">
+        <div class="device-media"><img src="device-iluma-i-clean.jpg" alt="IQOS ILUMA i"></div>
+        <div class="device-body">
+          <div class="eyebrow">ILUMA i</div>
+          <h3 class="display">Slim, button-free</h3>
+          <p>Button-free slim holder, auto-start on insertion. Our highest-volume model.</p>
+          <div class="device-spec"><div>Form<b>Split-type</b></div><div>Colour<b>Graphite</b></div></div>
+        </div>
+      </article>
+      <article class="device reveal">
+        <div class="device-media"><img src="device-iluma.jpg" alt="IQOS ILUMA"></div>
+        <div class="device-body">
+          <div class="eyebrow">ILUMA</div>
+          <h3 class="display">Standard kit</h3>
+          <p>Holder plus matte carry case. Durable and reliable, ideal for a first order.</p>
+          <div class="device-spec"><div>Form<b>Kit</b></div><div>Compatible<b>TEREA full range</b></div></div>
+        </div>
+      </article>
     </div>
+  </div>
+</section>
 
-    <div class="module__body">
-      <div class="bp" aria-label="Reserved checkout module preview">
-        <div class="bp__bar">
-          <span class="mono">MODULE / PAYMENTS</span>
-          <span class="bp__status"><i></i>Not live</span>
-        </div>
-
-        <div class="bp__row bp__row--head">
-          <span class="mono">Cart</span>
-          <span class="mono">Qty</span>
-          <span class="mono">Amount</span>
-        </div>
-
-        <div class="bp__row">
-          <span class="bp__ghost">Product line item</span>
-          <span class="bp__ghost">—</span>
-          <span class="bp__ghost">—</span>
-        </div>
-        <div class="bp__row">
-          <span class="bp__ghost">Shipping · age-verified delivery</span>
-          <span class="bp__ghost">—</span>
-          <span class="bp__ghost">—</span>
-        </div>
-
-        <div class="bp__row bp__row--total">
-          <span>Subtotal</span>
-          <span class="mono">0.00</span>
-        </div>
-
-        <div class="bp__cta">
-          <button class="btn btn--solid" type="button" disabled aria-disabled="true">Checkout — not live yet</button>
-          <a class="link-arrow" href="#contact">Order by email <span>→</span></a>
-        </div>
-
-        <div class="bp__chips">
-          <span>WooCommerce</span>
-          <span>Stripe · PayPal</span>
-          <span>Age verification at checkout</span>
-          <span>Shipping rules</span>
+<section class="section" id="wholesale">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="idx">03</div><h2 class="display">Wholesale terms</h2></div>
+    <div class="wholesale">
+      <div class="reveal">
+        <table class="table">
+          <thead><tr><th>Volume</th><th>Pricing</th><th>Dispatch</th></tr></thead>
+          <tbody>
+            <tr><td class="tier">1 – 5 cartons</td><td>Standard wholesale</td><td>Within 48h</td></tr>
+            <tr><td class="tier">6 – 20 cartons</td><td class="price">Tier discount · approx −8%</td><td>Within 48h</td></tr>
+            <tr><td class="tier">21+ cartons</td><td class="price">Custom quote</td><td>Scheduled + dedicated line</td></tr>
+            <tr><td class="tier">Devices, mixed</td><td class="price">Bundle quote</td><td>Same shipment</td></tr>
+          </tbody>
+        </table>
+        <div class="note">
+          The retail price of ¥650 per pack (JPY, tax included) is the Japan market reference and serves only as an anchor.
+          <b>Wholesale pricing is quoted per order</b> based on volume, flavour mix and destination; freight is itemised on the quote.
+          We recommend a five-carton first order, mixing up to three flavours.
         </div>
       </div>
+      <div class="reveal">
+        <div class="eyebrow" style="margin-bottom:18px">Settlement</div>
+        <div class="pay-list">
+          <div class="pay-row"><span>Bank transfer (T/T)</span><span>Active</span></div>
+          <div class="pay-row"><span>USDT (TRC-20)</span><span>Active</span></div>
+          <div class="pay-row"><span>Western Union</span><span>Active</span></div>
+          <div class="pay-row"><span>Card / online checkout</span><span>In progress</span></div>
+        </div>
+        <div class="pay-flag">● Online checkout reserved — one-click ordering once live</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <div class="module__copy">
-        <p class="module__lead">
-          When selling switches on, this block becomes a real cart: product lines, shipping,
-          tax, and a payment gateway — with the 21+ check carried through to checkout so
-          nothing is sold to a minor.
-        </p>
-        <ul class="module__list">
-          <li><strong>Products</strong> — already catalogued with SKUs, ready to import.</li>
-          <li><strong>Payments</strong> — card, wallet, or local method, added at go-live.</li>
-          <li><strong>Age</strong> — the entry gate plus a verification step at checkout.</li>
+<section class="section" id="shipping">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="idx">04</div><h2 class="display">Shipping flow</h2></div>
+    <div class="steps">
+      <div class="step reveal"><span class="n">01</span><b>Enquiry &amp; allocation</b><p>Flavours, quantity and destination confirmed; formal quote issued.</p></div>
+      <div class="step reveal"><span class="n">02</span><b>30% deposit</b><p>Stock is locked and the order enters the packing queue.</p></div>
+      <div class="step reveal"><span class="n">03</span><b>Japan warehouse packing</b><p>Picked, double-checked and packed within 48 hours.</p></div>
+      <div class="step reveal"><span class="n">04</span><b>Dispatch &amp; tracking</b><p>Packing video and tracking number provided on dispatch.</p></div>
+      <div class="step reveal"><span class="n">05</span><b>Balance before delivery</b><p>Remaining 70% settled before final delivery.</p></div>
+      <div class="step reveal"><span class="n">06</span><b>Receipt &amp; inspection</b><p>Inspect within 48h; issues handled under our guarantee.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="terms">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="idx">05</div><h2 class="display">Order &amp; delivery terms</h2></div>
+    <div class="cards-3">
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="6" width="18" height="13"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
+        <span class="tag">Deposit</span>
+        <b>Deposit to dispatch</b>
+        <p>A 30% deposit confirms the order; our Japan warehouse then reserves stock and schedules dispatch. Deposits are non-refundable but transferable to the next batch.</p>
+      </div>
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v18"/><path d="M5 10h14"/><path d="M6 16h12"/></svg>
+        <span class="tag">Balance</span>
+        <b>Balance before delivery</b>
+        <p>Once dispatched, we provide tracking and packing proof. The 70% balance is due before delivery; terms for repeat buyers can be discussed.</p>
+      </div>
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4"/><path d="M12 12v8"/></svg>
+        <span class="tag">Pick-up</span>
+        <b>Pick-up or your forwarder</b>
+        <p>Collect at our Tokyo warehouse, or use your own forwarder and broker. We provide the invoice, packing list and origin documents.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guarantee" style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="idx">06</div><h2 class="display">Safety &amp; guarantee</h2></div>
+    <p class="sec-sub reveal">Risk-return policy: refund, replacement or compensation in the cases below. Any order can be cancelled before dispatch, with only packing and handling costs deducted.</p>
+    <div class="cards-4">
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+        <span class="tag">01</span><b>Not shipped</b>
+        <p>If we fail to dispatch within 72 hours of payment and cannot give a schedule, the deposit is refunded in full or rolled into the next batch.</p>
+      </div>
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12h18"/><path d="M12 3v18"/><circle cx="12" cy="12" r="9"/></svg>
+        <span class="tag">02</span><b>Not delivered / customs hold</b>
+        <p>No tracking movement for 30 days, or a failed clearance: one free reshipment; if that also fails, a full refund excluding destination duties.</p>
+      </div>
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l9 5v8l-9 5-9-5V8z"/><path d="M12 9l4 2v4l-4 2-4-2v-4z"/></svg>
+        <span class="tag">03</span><b>Severe damage</b>
+        <p>Crushed cartons, moisture or deformed sticks: with unboxing video and photos, compensated by damage ratio or replaced, responded to within 48 hours.</p>
+      </div>
+      <div class="mini reveal">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 6h16v12H4z"/><path d="M8 10h8"/><path d="M8 14h5"/></svg>
+        <span class="tag">04</span><b>After-sales &amp; exit</b>
+        <p>Claims accepted within 7 days of receipt. Pre-dispatch orders can be cancelled unconditionally. Quarterly framework terms, including exchange for unsold stock, are available to repeat buyers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <div class="eyebrow">Wholesale Desk</div>
+      <h2 class="display">Request a price list.</h2>
+      <p>Send us flavours, quantity and destination. We reply within 24 hours with wholesale pricing, freight and estimated arrival. Repeat buyers can apply for credit terms and dedicated allocation.</p>
+      <div class="contact-actions">
+        <a class="btn light" data-wa="Hi, please send a TEREA wholesale quote. Flavours / quantity / destination:" href="https://wa.me/819012345678">WhatsApp us <span class="arrow">→</span></a>
+        <a class="btn ghost" style="color:#F4EFE3;border-color:rgba(244,239,227,.4)" href="mailto:chillstik@gmail.com">Email us</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="contact-list">
+        <div class="contact-row"><span>WhatsApp</span><a data-wa="Hi, I would like to ask about TEREA wholesale." href="https://wa.me/819012345678">+81 90-1234-5678</a></div>
+        <div class="contact-row"><span>Facebook</span><a href="https://www.facebook.com/chillstik" target="_blank" rel="noopener">facebook.com/chillstik</a></div>
+        <div class="contact-row"><span>Email</span><a href="mailto:chillstik@gmail.com">chillstik@gmail.com</a></div>
+        <div class="contact-row"><span>Hours</span><a href="#" style="pointer-events:none">JST 10:00 – 19:00 · Mon–Sat</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="brand">CHILLSTIK<em>.</em></div>
+        <p style="margin-top:16px">B2B supplier of heated tobacco products for international wholesalers. Sourced by our Tokyo team, shipped from Japan. This site is an independent trade-service showcase, not an authorised brand channel.</p>
+      </div>
+      <div>
+        <h4>Catalogue</h4>
+        <ul>
+          <li><a href="collection.html">All SKUs</a></li>
+          <li><a href="devices.html">Devices</a></li>
+          <li><a href="#wholesale">Wholesale terms</a></li>
+          <li><a href="#guarantee">Safety &amp; guarantee</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#shipping">Shipping flow</a></li>
+          <li><a href="#terms">Order terms</a></li>
+          <li><a href="mailto:chillstik@gmail.com">Wholesale enquiry</a></li>
+          <li><a href="exit.html">Leave site</a></li>
         </ul>
       </div>
     </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="contact" id="contact">
-    <div class="contact__inner">
-      <div class="contact__main">
-        <span class="eyebrow eyebrow--light">05 — Contact</span>
-        <h2 class="contact__title">Write to<br>the house.</h2>
-        <p class="contact__lede">
-          Availability, wholesale, press, or a question about a profile — one address reaches us.
-          We answer within two working days.
-        </p>
-
-        <div class="contact__mail">
-          <a href="mailto:chillstik@gmail.com" class="contact__email">chillstik@gmail.com</a>
-          <button class="copy" id="copyMail" type="button" data-copy="chillstik@gmail.com" aria-label="Copy email address">Copy</button>
-        </div>
-
-        <div class="contact__meta">
-          <span>21+ only</span>
-          <span>No online sales at this time</span>
-          <span>chillstik.com</span>
-        </div>
-      </div>
-
-      <aside class="contact__aside">
-        <div class="seal" aria-hidden="true">
-          <span class="seal__ring"></span>
-          <span class="seal__num">21<sup>+</sup></span>
-          <span class="seal__cap">Adult access</span>
-        </div>
-
-        <dl class="contact__facts">
-          <div><dt>Enquiries</dt><dd>chillstik@gmail.com</dd></div>
-          <div><dt>Wholesale</dt><dd>Rates on request</dd></div>
-          <div><dt>Press</dt><dd>Image set on request</dd></div>
-          <div><dt>Reply</dt><dd>Within 2 working days</dd></div>
-        </dl>
-      </aside>
-    </div>
-  </section>
-
-</main>
-
-<!-- ============ FOOTER ============ -->
-<footer class="foot">
-  <div class="foot__grid">
-    <div class="foot__brand">
-      <span class="foot__wordmark">CHILLSTIK</span>
-      <p>Five profiles, one quiet ritual.<br>An adult-only showcase, since 2026.</p>
-    </div>
-
-    <nav class="foot__nav" aria-label="Footer">
-      <a href="#collection">Collection</a>
-      <a href="#house">House</a>
-      <a href="#order">Order</a>
-      <a href="#contact">Contact</a>
-      <a href="exit.html" rel="nofollow">Exit</a>
-    </nav>
-
-    <div class="foot__contact">
-      <span class="mono">Enquiries</span>
-      <a href="mailto:chillstik@gmail.com">chillstik@gmail.com</a>
-    </div>
-
-    <div class="foot__legal">
-      <span class="mono">21+ / Legal</span>
+    <div class="warn">
+      <div class="age">21+</div>
       <p>
-        Intended for adults aged 21 and over. Nicotine is an addictive chemical.
-        Not for sale to minors. This site currently displays products only; no orders
-        are accepted online. TEREA® and IQOS® are trademarks of their respective owners.
-        Chillstik is not affiliated with, endorsed by, or sponsored by Philip Morris
-        International or its affiliates.
+        This site is intended for adults aged 21 and over and licensed wholesalers. Products contain nicotine — nicotine is an addictive chemical — and are not smoking-cessation products.
+        TEREA®, IQOS® and ILUMA™ are trademarks of Philip Morris International; this site is an independent trade-service showcase.
+        Heated tobacco products are not approved for retail sale to consumers in mainland China; market access and sales rules are governed by local law.
+        © 2026 CHILLSTIK. All rights reserved.
       </p>
     </div>
   </div>
-
-  <div class="foot__bar">
-    <span>© 2026 Chillstik</span>
-    <span class="foot__bar-mid">21+ · Nicotine is addictive</span>
-    <span>chillstik.com</span>
-  </div>
 </footer>
 
-<!-- ============ 退出遮罩（Exit 按钮就地生效，配合 exit.html 兜底） ============ -->
-<div class="exitwall" id="exitWall" hidden role="dialog" aria-modal="true" aria-labelledby="exitTitle">
-  <div class="exitwall__card">
-    <span class="eyebrow eyebrow--light">Chillstik — access restricted</span>
-    <h2 class="exitwall__title" id="exitTitle">This site isn't<br>for <em>everyone</em>.</h2>
-    <p>
-      Chillstik is a showcase of tobacco and nicotine products, restricted to adults aged
-      21 and over. You've indicated that you don't meet that requirement, so the site stays closed.
-    </p>
-    <p>
-      Nicotine is an addictive chemical. If you're looking for help quitting tobacco or
-      nicotine, your doctor or a local quitline is the right place to start.
-    </p>
-    <div class="exitwall__actions">
-      <a class="btn btn--solid" href="https://www.google.com" rel="nofollow noopener">Leave this site</a>
-      <button class="btn btn--ghost" type="button" id="exitBack">I'm 21+ — return</button>
+<div class="gate" id="gate">
+  <div class="gate-in">
+    <div class="brand">CHILLSTIK<em>.</em></div>
+    <div class="en">Adult Access Only · Wholesale</div>
+    <h2>Are you 21 or older?</h2>
+    <p>This site presents heated tobacco and nicotine products to adults and licensed wholesalers only. By entering you confirm you are of legal age and will use this information in accordance with the laws of your market.</p>
+    <div class="gate-actions">
+      <button class="btn" id="gate-yes">I am 21 or older · Enter</button>
+      <button class="btn ghost" id="gate-no">Under 21 · Leave</button>
     </div>
+    <div class="fine">Nicotine is an addictive chemical · Adult use only</div>
   </div>
 </div>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" aria-label="Back to top">↑</button>
 
+<script src="products.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

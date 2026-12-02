@@ -1,252 +1,127 @@
-/* =========================================================
-   CHILLSTIK — interactions
-   1. 21+ gate   2. header   3. mobile nav   4. reveal
-   5. copy email 6. toast
-   ========================================================= */
-
+/* CHILLSTIK · interactions and rendering */
 (function () {
-  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
-  var STORE_KEY   = 'chillstik_age_ok_v1';
-  var STORE_DAYS  = 30;
-  var root        = document.documentElement;
-  var body        = document.body;
-  var gate        = document.getElementById('ageGate');
-  var gateEnter   = document.getElementById('gateEnter');
-
-  /* ---------------- 1. age gate ---------------- */
-
-  function readPass() {
+  /* ---------- age gate ---------- */
+  const KEY = "chillstik_age_ok_v2";
+  const gate = $("#gate");
+  if (gate) {
+    let ok = false;
     try {
-      var raw = localStorage.getItem(STORE_KEY);
-      if (!raw) return false;
-      var t = parseInt(raw, 10);
-      if (!t) return false;
-      var age = (Date.now() - t) / 86400000;
-      return age >= 0 && age < STORE_DAYS;
-    } catch (e) { return false; }
-  }
-
-  function savePass() {
-    try { localStorage.setItem(STORE_KEY, String(Date.now())); } catch (e) {}
-  }
-
-  function openSite() {
-    ageVerified = true;
-    body.classList.remove('is-gated');
-    if (gate) {
-      gate.classList.add('gate--out');
-      window.setTimeout(function () {
-        gate.hidden = true;
-      }, 700);
-    }
-    startReveal();
-    if (typeof onScroll === 'function') onScroll();
-  }
-
-  var passed = readPass();
-  var ageVerified = false;
-  if (passed) {
-    root.classList.add('age-ok');
-    openSite();
-  } else {
-    if (gateEnter) {
-      gateEnter.focus({ preventScroll: true });
-      gateEnter.addEventListener('click', function () {
-        savePass();
-        openSite();
-        /* 记住后，刷新页面不再重复弹窗 */
-      });
-    }
-    /* 门未通过时禁止背景滚动 */
-    body.classList.add('is-gated');
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && gate && !gate.hidden) {
-        if (!openExitWall()) window.location.href = 'exit.html';
-      }
+      const t = parseInt(localStorage.getItem(KEY), 10);
+      ok = t && (Date.now() - t) / 86400000 < 30;
+    } catch (e) {}
+    if (ok) gate.classList.add("hidden");
+    else document.documentElement.style.overflow = "hidden";
+    const yes = $("#gate-yes"), no = $("#gate-no");
+    if (yes) yes.addEventListener("click", () => {
+      try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+      gate.classList.add("hidden");
+      document.documentElement.style.overflow = "";
     });
+    if (no) no.addEventListener("click", () => { location.href = "exit.html"; });
   }
 
-  /* ---------------- 2. header state ---------------- */
+  /* ---------- mobile nav ---------- */
+  const burger = $(".burger"), nav = $(".nav");
+  if (burger && nav) burger.addEventListener("click", () => nav.classList.toggle("open"));
 
-  var head = document.getElementById('head');
-  var contactSec = document.getElementById('contact');
-  var footBar = document.querySelector('.foot');
+  /* ---------- reveal on scroll ---------- */
+  const io = new IntersectionObserver((es) => {
+    es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  $$(".reveal").forEach((el) => io.observe(el));
 
-  function onScroll() {
-    var y = window.pageYOffset || document.documentElement.scrollTop;
-    if (head) {
-      head.classList.toggle('head--scrolled', y > 24);
-
-      /* 头部下方实际压着什么，就跟着换色 */
-      var probeY = (head.offsetHeight || 74) + 3;
-      var probe = document.elementFromPoint(
-        Math.min(window.innerWidth - 4, window.innerWidth < 720 ? 24 : 260),
-        probeY
-      );
-      var dark = !!(probe && probe.closest('.contact, .foot'));
-      head.classList.toggle('head--dark', dark);
-    }
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-  onScroll();
-
-  /* ---------------- 3. mobile nav ---------------- */
-
-  var burger = document.getElementById('burger');
-  var nav = document.getElementById('nav');
-
-  if (burger && nav) {
-    burger.addEventListener('click', function () {
-      var isOpen = nav.classList.toggle('is-open');
-      burger.setAttribute('aria-expanded', String(isOpen));
-      burger.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-    });
-
-    nav.addEventListener('click', function (e) {
-      if (e.target.closest('a')) {
-        nav.classList.remove('is-open');
-        burger.setAttribute('aria-expanded', 'false');
-      }
-    });
+  /* ---------- floating contact ---------- */
+  if (!document.querySelector(".float-contact") && window.CHILLSTIK) {
+    const box = document.createElement("div");
+    box.className = "float-contact";
+    box.innerHTML = `
+      <a href="${CHILLSTIK.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12-3zM12 4.7a7.3 7.3 0 0 1 0 14.6 7.2 7.2 0 0 1-3.7-1l-.3-.2-2.6.7.7-2.5-.2-.3A7.3 7.3 0 0 1 12 4.7zm-2.6 3.5c-.2 0-.5.1-.7.3-.2.3-.8 1-.8 2s.7 2 .9 2.2c.1.2 1.5 2.4 3.7 3.2 1.8.7 2.2.6 2.6.5.4 0 1.2-.5 1.4-1 .2-.5.2-.9.1-1l-.5-.3-1.3-.6c-.2 0-.4-.1-.5.1l-.5.6c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.8-1.1-.6-.5-1-1.2-1.1-1.4-.1-.2 0-.3.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.6-1.4c-.1-.4-.3-.4-.4-.4z"/></svg>
+      </a>
+      <a href="mailto:${CHILLSTIK.email}" aria-label="Email">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>`;
+    document.body.appendChild(box);
   }
 
-  /* ---------------- 4. reveal on scroll ---------------- */
-
-  var revealed = false;
-
-  function startReveal() {
-    if (revealed) return;
-    revealed = true;
-
-    var items = document.querySelectorAll('.reveal');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    if (reduce || !('IntersectionObserver' in window)) {
-      items.forEach(function (el) { el.classList.add('is-in'); });
-      return;
-    }
-
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
-
-    items.forEach(function (el, i) {
-      el.style.transitionDelay = (i * 90) + 'ms';
-      io.observe(el);
-    });
-
-    /* 首屏元素直接入场，不等滚动 */
-    window.setTimeout(function () {
-      document.querySelectorAll('.hero .reveal').forEach(function (el) {
-        el.classList.add('is-in');
-      });
-    }, 120);
+  /* ---------- back to top ---------- */
+  const top = $(".totop");
+  if (top) {
+    addEventListener("scroll", () => top.classList.toggle("on", scrollY > 600), { passive: true });
+    top.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
   }
 
-  /* ---------------- 5. copy email ---------------- */
+  /* ---------- tabs ---------- */
+  $$("[data-tab]").forEach((btn) => btn.addEventListener("click", () => {
+    $$("[data-tab]").forEach((b) => b.classList.remove("on"));
+    $$(".panel").forEach((p) => p.classList.remove("on"));
+    btn.classList.add("on");
+    const panel = $("#panel-" + btn.dataset.tab);
+    if (panel) panel.classList.add("on");
+  }));
 
-  var copyBtn = document.getElementById('copyMail');
-  var toast = document.getElementById('toast');
-
-  function showToast(text) {
-    if (!toast) return;
-    toast.textContent = text;
-    toast.classList.add('is-on');
-    window.clearTimeout(showToast.timer);
-    showToast.timer = window.setTimeout(function () {
-      toast.classList.remove('is-on');
-    }, 2200);
-  }
-
-  function legacyCopy(text) {
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.left = '-9999px';
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); } catch (e) {}
-    document.body.removeChild(ta);
-  }
-
-  if (copyBtn) {
-    copyBtn.addEventListener('click', function () {
-      var text = copyBtn.getAttribute('data-copy') || '';
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          copied();
-        }).catch(function () {
-          legacyCopy(text); copied();
-        });
-      } else {
-        legacyCopy(text); copied();
-      }
-      function copied() {
-        copyBtn.textContent = 'Copied';
-        copyBtn.classList.add('is-done');
-        showToast('Address copied');
-        window.setTimeout(function () {
-          copyBtn.textContent = 'Copy';
-          copyBtn.classList.remove('is-done');
-        }, 2000);
-      }
-    });
-  }
-
-  /* ---------------- 6. 退出遮罩 ---------------- */
-
-  var exitWall = document.getElementById('exitWall');
-  var exitBack = document.getElementById('exitBack');
-
-  function openExitWall(e) {
-    if (!exitWall) return false;
-    if (e) e.preventDefault();
-    exitWall.hidden = false;
-    body.classList.add('is-gated');
-    if (exitBack) exitBack.focus({ preventScroll: true });
-    return true;
-  }
-
-  function closeExitWall() {
-    if (!exitWall) return;
-    exitWall.hidden = true;
-    if (ageVerified) body.classList.remove('is-gated');
-  }
-
-  document.querySelectorAll('a[href="exit.html"]').forEach(function (a) {
-    a.addEventListener('click', function (e) { openExitWall(e); });
+  /* ---------- prefilled WhatsApp links ---------- */
+  $$("[data-wa]").forEach((a) => {
+    const text = encodeURIComponent(a.dataset.wa || "");
+    if (CHILLSTIK.whatsapp && text) a.href = CHILLSTIK.whatsapp + "?text=" + text;
   });
 
-  if (exitBack) exitBack.addEventListener('click', closeExitWall);
+  /* ---------- product detail ---------- */
+  const mount = $("#product-mount");
+  if (mount) {
+    const id = new URLSearchParams(location.search).get("sku") || "regular";
+    const p = CHILLSTIK.products.find((x) => x.id === id) || CHILLSTIK.products[0];
+    document.title = `${p.en} · TEREA — CHILLSTIK`;
 
-  /* Escape：门页未过 → 退出遮罩；遮罩已开 → 关闭 */
-  document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Escape') return;
-    if (exitWall && !exitWall.hidden) { closeExitWall(); return; }
-  });
+    const main = p.images[0], rest = p.images.slice(1);
+    mount.innerHTML = `
+      <div class="product-grid">
+        <div>
+          <div class="gallery">
+            <figure class="main"><img src="${main.src}" alt="${p.en}"></figure>
+            ${rest.map((im) => `<figure><img src="${im.src}" alt="${im.cap}" loading="lazy"><figcaption>${im.cap}</figcaption></figure>`).join("")}
+          </div>
+        </div>
+        <div>
+          <div class="p-sub">TEREA for IQOS ILUMA · Collection 01</div>
+          <h1 class="display p-title">${p.en}</h1>
+          <div class="cn" style="font-size:13px;color:#7C7363;letter-spacing:.08em;margin-bottom:22px">${p.sub} · Japan edition · 20 sticks per pack</div>
+          <p class="p-desc">${p.taste}</p>
 
-  /* ---------------- 7. 平滑锚点（补偿吸顶头部） ---------------- */
+          <table class="spec-table">
+            <tr><td>Compatible devices</td><td>IQOS ILUMA / ILUMA i</td></tr>
+            <tr><td>Format</td><td>20 sticks / pack · 10 packs / carton</td></tr>
+            <tr><td>Barcode</td><td class="mono">7622100832478</td></tr>
+            <tr><td>Origin / edition</td><td>Japan domestic</td></tr>
+            <tr><td>Minimum order</td><td>1 carton · mixed accepted</td></tr>
+          </table>
 
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest('a[href^="#"]');
-    if (!a) return;
-    var id = a.getAttribute('href');
-    if (id === '#' || id.length < 2) return;
-    var target = document.querySelector(id);
-    if (!target) return;
+          <div class="p-price">
+            <div class="ref">${p.ref}<small>Japan retail reference · JPY / pack</small></div>
+            <div class="w">Wholesale price<br>quoted per volume</div>
+          </div>
 
-    e.preventDefault();
-    var top = target.getBoundingClientRect().top + window.pageYOffset - 66;
-    window.scrollTo({ top: top, behavior: 'smooth' });
-    history.replaceState(null, '', id);
-  });
+          <div class="p-actions">
+            <a class="btn" data-wa="Hi, I would like a wholesale quote for TEREA ${p.en}." href="${CHILLSTIK.whatsapp}">WhatsApp enquiry <span class="arrow">→</span></a>
+            <a class="btn ghost" href="mailto:${CHILLSTIK.email}?subject=${encodeURIComponent("Wholesale enquiry · " + p.en)}">Email enquiry</a>
+          </div>
 
+          <div class="switch">
+            <span>Other flavours</span>
+            ${CHILLSTIK.products.filter((x) => x.status === "in").map((x) =>
+              `<a href="product.html?sku=${x.id}" class="${x.id === p.id ? "on" : ""}">${x.en}</a>`).join("")}
+          </div>
+        </div>
+      </div>`;
+  }
+
+  /* ---------- collection grids ---------- */
+  const skuGrid = $("#sku-grid"), outGrid = $("#sku-grid-out");
+  if (skuGrid && CHILLSTIK.products) {
+    skuGrid.innerHTML = CHILLSTIK.products.filter((p) => p.status === "in").map(renderSKU).join("");
+    if (outGrid) outGrid.innerHTML = CHILLSTIK.products.filter((p) => p.status === "out").map(renderSKU).join("");
+  }
 })();

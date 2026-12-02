@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product detail — CHILLSTIK</title>
+<meta name="description" content="TEREA flavour detail: pack front, back, carton set, stick shot and campaign image, with specs and wholesale enquiry.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announce"><b>WHOLESALE ONLY</b><i>·</i><span>21+ ADULT</span><i class="hide-sm">·</i><span class="hide-sm">JAPAN DIRECT PROCUREMENT</span><i class="hide-sm">·</i><span class="hide-sm">WORLDWIDE SHIPPING</span></div>
+
+<header class="header">
+  <div class="header-in">
+    <a class="brand" href="index.html">CHILLSTIK<em>.</em></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="devices.html">Devices</a>
+      <a href="index.html#wholesale">Wholesale</a>
+      <a href="index.html#shipping">Shipping</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a class="btn desk" data-wa="Hi, I would like the TEREA wholesale price list." href="https://wa.me/819012345678">WhatsApp us <span class="arrow">→</span></a>
+  </div>
+</header>
+
+<main class="product">
+  <div class="wrap">
+    <div class="crumb" style="margin-bottom:30px"><a href="index.html">Home</a> / <a href="collection.html">Collection</a> / <span id="crumb-name">TEREA</span></div>
+    <div id="product-mount"></div>
+  </div>
+</main>
+
+<section class="section" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head"><div class="idx">Policy</div><h2 class="display">Wholesale &amp; shipping</h2></div>
+    <div class="cards-3">
+      <div class="mini"><span class="tag">Pricing</span><b>Tiered quotes</b><p>Standard wholesale for 1–5 cartons, about −8% for 6–20, custom quote above 21. Retail prices are reference only.</p></div>
+      <div class="mini"><span class="tag">Payment</span><b>30% deposit + 70% balance</b><p>Deposit locks stock and triggers dispatch; the balance is due before delivery. Tokyo warehouse pick-up available.</p></div>
+      <div class="mini"><span class="tag">Protection</span><b>Risk-return policy</b><p>Full refund if not shipped, one free reshipment on customs hold, compensation for severe damage.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="warn" style="border-top:0;padding-top:0">
+      <div class="age">21+</div>
+      <p>For adults aged 21 and over and licensed wholesalers only. Products contain nicotine, an addictive chemical, and are not smoking-cessation products. TEREA®, IQOS® and ILUMA™ are trademarks of Philip Morris International. © 2026 CHILLSTIK.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="gate" id="gate">
+  <div class="gate-in">
+    <div class="brand">CHILLSTIK<em>.</em></div>
+    <div class="en">Adult Access Only · Wholesale</div>
+    <h2>Are you 21 or older?</h2>
+    <p>This site presents heated tobacco and nicotine products to adults and licensed wholesalers only. By entering you confirm you are of legal age and will use this information in accordance with the laws of your market.</p>
+    <div class="gate-actions">
+      <button class="btn" id="gate-yes">I am 21 or older · Enter</button>
+      <button class="btn ghost" id="gate-no">Under 21 · Leave</button>
+    </div>
+    <div class="fine">Nicotine is an addictive chemical · Adult use only</div>
+  </div>
+</div>
+
+<button class="totop" aria-label="Back to top">↑</button>
+
+<script src="products.js"></script>
+<script src="main.js"></script>
+<script>
+  const id = new URLSearchParams(location.search).get("sku") || "regular";
+  const p = window.CHILLSTIK.products.find(x => x.id === id);
+  if (p) document.getElementById("crumb-name").textContent = "TEREA " + p.en;
+</script>
+</body>
+</html>

@@ -2,60 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Access not permitted — Chillstik</title>
-<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Session closed — CHILLSTIK</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<style>
-  body{ background:var(--dark, #100E0C); color:#EFE8DC; }
-  .exit-wrap{
-    min-height:100vh; display:grid; place-items:center;
-    padding:clamp(24px,6vw,64px);
-  }
-  .exit-card{
-    max-width:560px; width:100%;
-    border:1px solid rgba(239,232,220,.18);
-    padding:clamp(28px,5vw,52px);
-  }
-  .exit-card .eyebrow{ color:rgba(239,232,220,.5); }
-  .exit-card h1{
-    font-family:"Cormorant Garamond",Georgia,serif; font-weight:300;
-    font-size:clamp(2rem,5.4vw,3.2rem); line-height:1; letter-spacing:-.01em;
-    margin:.5em 0 .35em;
-  }
-  .exit-card h1 em{ font-style:italic; color:#C9A874; }
-  .exit-card p{ font-size:13.5px; line-height:1.8; color:rgba(239,232,220,.66); }
-  .exit-card .actions{ display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
-  .exit-card .btn--solid{ background:#EFE8DC; color:#12100E; border-color:#EFE8DC; }
-  .exit-card .btn--solid:hover{ background:#C9A874; border-color:#C9A874; color:#12100E; }
-  .exit-card .btn--ghost{ color:rgba(239,232,220,.72); }
-  .exit-foot{
-    margin-top:34px; padding-top:16px; border-top:1px solid rgba(239,232,220,.14);
-    font-size:9px; letter-spacing:.2em; text-transform:uppercase; color:rgba(239,232,220,.38);
-  }
-</style>
 </head>
 <body>
-  <main class="exit-wrap">
-    <div class="exit-card">
-      <span class="eyebrow">Chillstik — access restricted</span>
-      <h1>This site isn't<br>for <em>everyone</em>.</h1>
-      <p>
-        Chillstik is a showcase of tobacco and nicotine products and is restricted to
-        adults aged 21 and over. You've indicated that you don't meet that requirement,
-        so the site will stay closed.
-      </p>
-      <p>
-        Nicotine is an addictive chemical. If you're looking for help quitting tobacco
-        or nicotine, your doctor or a local quitline is the right place to start.
-      </p>
-      <div class="actions">
-        <a class="btn btn--solid" href="https://www.google.com" rel="nofollow noopener">Leave this site</a>
-        <a class="btn btn--ghost" href="index.html" rel="nofollow">I'm 21+ — return</a>
-      </div>
-      <div class="exit-foot">21+ only · Nicotine is addictive · chillstik.com</div>
-    </div>
-  </main>
+<div class="gate" style="position:static;height:100vh">
+  <div class="gate-in">
+    <div class="brand">CHILLSTIK<em>.</em></div>
+    <div class="en">Session Closed</div>
+    <h2>You have left the site.</h2>
+    <p>This content is intended for adults aged 21 and over. You may close this window, or return to the homepage to verify your age again.</p>
+    <div class="gate-actions"><a class="btn ghost" href="index.html">Back to homepage</a></div>
+    <div class="fine">Nicotine is an addictive chemical · Adult use only</div>
+  </div>
+</div>
 </body>
 </html>
