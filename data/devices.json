@@ -1,0 +1,80 @@
+[
+  {
+    "id": "prime",
+    "name": "IQOS ILUMA i PRIME",
+    "eyebrow": "ILUMA i PRIME",
+    "tagline": "All-in-one flagship",
+    "img": "/media/device-prime.jpg",
+    "desc": "One-piece body with touch display and a full-day battery, paired with the full TEREA range.",
+    "specs": [
+      {
+        "k": "Form",
+        "v": "All-in-one"
+      },
+      {
+        "k": "Compatible",
+        "v": "TEREA full range"
+      },
+      {
+        "k": "Heating",
+        "v": "SMARTCORE induction"
+      },
+      {
+        "k": "Colours",
+        "v": "Purple / Black / Silver"
+      }
+    ]
+  },
+  {
+    "id": "iluma-i",
+    "name": "IQOS ILUMA i",
+    "eyebrow": "ILUMA i",
+    "tagline": "Slim, button-free",
+    "img": "/media/device-iluma-i-clean.jpg",
+    "desc": "Button-free slim holder that starts on insertion, used with a charging case.",
+    "specs": [
+      {
+        "k": "Form",
+        "v": "Split-type"
+      },
+      {
+        "k": "Compatible",
+        "v": "TEREA full range"
+      },
+      {
+        "k": "Heating",
+        "v": "SMARTCORE induction"
+      },
+      {
+        "k": "Colour",
+        "v": "Graphite"
+      }
+    ]
+  },
+  {
+    "id": "iluma",
+    "name": "IQOS ILUMA",
+    "eyebrow": "ILUMA",
+    "tagline": "Standard kit",
+    "img": "/media/device-iluma.jpg",
+    "desc": "Holder plus matte carry case, durable and reliable, ideal for a first order.",
+    "specs": [
+      {
+        "k": "Form",
+        "v": "Kit"
+      },
+      {
+        "k": "Compatible",
+        "v": "TEREA full range"
+      },
+      {
+        "k": "Heating",
+        "v": "SMARTCORE induction"
+      },
+      {
+        "k": "Colours",
+        "v": "Graphite / Blue"
+      }
+    ]
+  }
+]

@@ -10,7 +10,7 @@
 </head>
 <body>
 
-<div class="announce"><b>WHOLESALE ONLY</b><i>·</i><span>21+ ADULT</span><i class="hide-sm">·</i><span class="hide-sm">JAPAN DIRECT PROCUREMENT</span><i class="hide-sm">·</i><span class="hide-sm">WORLDWIDE SHIPPING</span></div>
+<div class="announce" id="announce"><b>WHOLESALE ONLY</b><i>·</i><span>21+ ADULT</span><i class="hide-sm">·</i><span class="hide-sm">JAPAN DIRECT PROCUREMENT</span><i class="hide-sm">·</i><span class="hide-sm">WORLDWIDE SHIPPING</span></div>
 
 <header class="header">
   <div class="header-in">
@@ -42,7 +42,7 @@
         <a class="btn" href="collection.html">Browse in-stock SKUs <span class="arrow">→</span></a>
         <a class="btn ghost" data-wa="Hi, please send me the TEREA wholesale price list." href="https://wa.me/819012345678">Get wholesale pricing</a>
       </div>
-      <div class="hero-stats">
+      <div class="hero-stats" id="hero-stats">
         <div><b>20+</b><small>Japan flavours</small></div>
         <div><b>48h</b><small>Dispatch</small></div>
         <div><b>5</b><small>In-stock SKUs</small></div>
@@ -51,7 +51,7 @@
     </div>
     <div class="hero-media reveal">
       <span class="tag">Collection 01</span>
-      <img src="hero-collection.jpg" alt="TEREA range with IQOS ILUMA devices">
+      <img src="/media/hero-collection.jpg" alt="TEREA range with IQOS ILUMA devices">
       <div class="cap"><span>TEREA® for IQOS ILUMA™</span><span>Japan Domestic Edition</span></div>
     </div>
   </div>
@@ -70,48 +70,12 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="idx">01</div>
-      <h2 class="display">In stock · 5 SKUs</h2>
+      <h2 class="display">In stock · <span id="stock-count">5</span> SKUs</h2>
       <a class="more" href="collection.html">View all SKUs (20+) →</a>
     </div>
     <p class="sec-sub reveal">Five flavours currently held in our Japan warehouse. Minimum order one carton, mixed cartons accepted. Remaining flavours are listed as “restocking · pre-order” on the full SKU page.</p>
 
-    <div class="grid-products">
-      <a class="card reveal" href="product.html?sku=regular">
-        <div class="card-media"><img src="carton-regular.jpg" alt="TEREA Regular"><span class="badge">IN STOCK</span></div>
-        <div class="card-body">
-          <h3>Regular</h3><div class="cn">Original blend</div>
-          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
-        </div>
-      </a>
-      <a class="card reveal" href="product.html?sku=mint">
-        <div class="card-media"><img src="carton-mint.jpg" alt="TEREA Mint"><span class="badge">IN STOCK</span></div>
-        <div class="card-body">
-          <h3>Mint</h3><div class="cn">Cool peppermint</div>
-          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
-        </div>
-      </a>
-      <a class="card reveal" href="product.html?sku=yellow">
-        <div class="card-media"><img src="carton-yellow.jpg" alt="TEREA Yellow Menthol"><span class="badge">IN STOCK</span></div>
-        <div class="card-body">
-          <h3>Yellow Menthol</h3><div class="cn">Lemon menthol</div>
-          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
-        </div>
-      </a>
-      <a class="card reveal" href="product.html?sku=tropical">
-        <div class="card-media"><img src="carton-tropical.jpg" alt="TEREA Tropical Menthol"><span class="badge">IN STOCK</span></div>
-        <div class="card-body">
-          <h3>Tropical Menthol</h3><div class="cn">Mango &amp; passion fruit</div>
-          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
-        </div>
-      </a>
-      <a class="card reveal" href="product.html?sku=purple">
-        <div class="card-media"><img src="carton-purple.jpg" alt="TEREA Purple Menthol"><span class="badge">IN STOCK</span></div>
-        <div class="card-body">
-          <h3>Purple Menthol</h3><div class="cn">Grape &amp; berry</div>
-          <div class="card-price"><div class="ref">650<i>JPY / PACK · REF.</i></div><div class="wholesale-lbl">Wholesale<br>quote</div></div>
-        </div>
-      </a>
-    </div>
+    <div class="grid-products" id="home-sku-grid"></div>
   </div>
 </section>
 
@@ -123,35 +87,7 @@
       <a class="more" href="devices.html">Device details →</a>
     </div>
     <p class="sec-sub reveal">Devices and sticks work as one system. These three are our core line and can be bundled with TEREA cartons.</p>
-    <div class="grid-devices">
-      <article class="device reveal">
-        <div class="device-media"><img src="device-prime.jpg" alt="IQOS ILUMA i PRIME"></div>
-        <div class="device-body">
-          <div class="eyebrow">ILUMA i PRIME</div>
-          <h3 class="display">All-in-one flagship</h3>
-          <p>One-piece body with touch display and a full-day battery. Built for premium and gift buyers.</p>
-          <div class="device-spec"><div>Form<b>All-in-one</b></div><div>Compatible<b>TEREA full range</b></div></div>
-        </div>
-      </article>
-      <article class="device reveal">
-        <div class="device-media"><img src="device-iluma-i-clean.jpg" alt="IQOS ILUMA i"></div>
-        <div class="device-body">
-          <div class="eyebrow">ILUMA i</div>
-          <h3 class="display">Slim, button-free</h3>
-          <p>Button-free slim holder, auto-start on insertion. Our highest-volume model.</p>
-          <div class="device-spec"><div>Form<b>Split-type</b></div><div>Colour<b>Graphite</b></div></div>
-        </div>
-      </article>
-      <article class="device reveal">
-        <div class="device-media"><img src="device-iluma.jpg" alt="IQOS ILUMA"></div>
-        <div class="device-body">
-          <div class="eyebrow">ILUMA</div>
-          <h3 class="display">Standard kit</h3>
-          <p>Holder plus matte carry case. Durable and reliable, ideal for a first order.</p>
-          <div class="device-spec"><div>Form<b>Kit</b></div><div>Compatible<b>TEREA full range</b></div></div>
-        </div>
-      </article>
-    </div>
+    <div class="grid-devices" id="home-device-grid"></div>
   </div>
 </section>
 
@@ -266,14 +202,14 @@
       <p>Send us flavours, quantity and destination. We reply within 24 hours with wholesale pricing, freight and estimated arrival. Repeat buyers can apply for credit terms and dedicated allocation.</p>
       <div class="contact-actions">
         <a class="btn light" data-wa="Hi, please send a TEREA wholesale quote. Flavours / quantity / destination:" href="https://wa.me/819012345678">WhatsApp us <span class="arrow">→</span></a>
-        <a class="btn ghost" style="color:#F4EFE3;border-color:rgba(244,239,227,.4)" href="mailto:chillstik@gmail.com">Email us</a>
+        <a class="btn ghost" style="color:#F4EFE3;border-color:rgba(244,239,227,.4)" data-site-email href="mailto:chillstik@gmail.com">Email us</a>
       </div>
     </div>
     <div class="reveal">
       <div class="contact-list">
-        <div class="contact-row"><span>WhatsApp</span><a data-wa="Hi, I would like to ask about TEREA wholesale." href="https://wa.me/819012345678">+81 90-1234-5678</a></div>
+        <div class="contact-row"><span>WhatsApp</span><a data-wa="Hi, I would like to ask about TEREA wholesale." data-site-phone href="https://wa.me/819012345678">+81 90-1234-5678</a></div>
         <div class="contact-row"><span>Facebook</span><a href="https://www.facebook.com/chillstik" target="_blank" rel="noopener">facebook.com/chillstik</a></div>
-        <div class="contact-row"><span>Email</span><a href="mailto:chillstik@gmail.com">chillstik@gmail.com</a></div>
+        <div class="contact-row"><span>Email</span><a data-site-email="text" href="mailto:chillstik@gmail.com">chillstik@gmail.com</a></div>
         <div class="contact-row"><span>Hours</span><a href="#" style="pointer-events:none">JST 10:00 – 19:00 · Mon–Sat</a></div>
       </div>
     </div>
@@ -301,7 +237,7 @@
         <ul>
           <li><a href="#shipping">Shipping flow</a></li>
           <li><a href="#terms">Order terms</a></li>
-          <li><a href="mailto:chillstik@gmail.com">Wholesale enquiry</a></li>
+          <li><a data-site-email href="mailto:chillstik@gmail.com">Wholesale enquiry</a></li>
           <li><a href="exit.html">Leave site</a></li>
         </ul>
       </div>
@@ -334,7 +270,7 @@
 
 <button class="totop" aria-label="Back to top">↑</button>
 
-<script src="products.js"></script>
+<script src="data.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

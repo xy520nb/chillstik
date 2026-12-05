@@ -10,7 +10,7 @@
 </head>
 <body>
 
-<div class="announce"><b>WHOLESALE ONLY</b><i>·</i><span>21+ ADULT</span><i class="hide-sm">·</i><span class="hide-sm">JAPAN DIRECT PROCUREMENT</span><i class="hide-sm">·</i><span class="hide-sm">WORLDWIDE SHIPPING</span></div>
+<div class="announce" id="announce"><b>WHOLESALE ONLY</b><i>·</i><span>21+ ADULT</span><i class="hide-sm">·</i><span class="hide-sm">JAPAN DIRECT PROCUREMENT</span><i class="hide-sm">·</i><span class="hide-sm">WORLDWIDE SHIPPING</span></div>
 
 <header class="header">
   <div class="header-in">
@@ -71,12 +71,7 @@
 
 <button class="totop" aria-label="Back to top">↑</button>
 
-<script src="products.js"></script>
+<script src="data.js"></script>
 <script src="main.js"></script>
-<script>
-  const id = new URLSearchParams(location.search).get("sku") || "regular";
-  const p = window.CHILLSTIK.products.find(x => x.id === id);
-  if (p) document.getElementById("crumb-name").textContent = "TEREA " + p.en;
-</script>
 </body>
 </html>

@@ -1,0 +1,35 @@
+{
+  "brand": "CHILLSTIK",
+  "email": "chillstik@gmail.com",
+  "whatsapp": "https://wa.me/819012345678",
+  "facebook": "https://www.facebook.com/chillstik",
+  "phone": "+81 90-1234-5678",
+  "announce": [
+    "WHOLESALE ONLY",
+    "21+ ADULT",
+    "JAPAN DIRECT PROCUREMENT",
+    "WORLDWIDE SHIPPING"
+  ],
+  "stats": [
+    {
+      "value": "20+",
+      "label": "Japan flavours"
+    },
+    {
+      "value": "48h",
+      "label": "Dispatch"
+    },
+    {
+      "value": "5",
+      "label": "In-stock SKUs"
+    },
+    {
+      "value": "1 ct",
+      "label": "Minimum order"
+    }
+  ],
+  "refNote": "JPY / PACK · REF.",
+  "currency": "JPY",
+  "moq": "1 carton · mixed accepted",
+  "lead": "In stock 48h · pre-order 7–14 days"
+}

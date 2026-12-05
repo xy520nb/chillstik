@@ -1,0 +1,173 @@
+# ============================================================
+# CHILLSTIK · Pages CMS 后台配置
+# 后台地址：https://app.pagescms.org
+# 登录方式：GitHub 账号（xy520nb），别人没有这个账号就进不来
+# ============================================================
+
+media:
+  input: media
+  output: /media
+
+content:
+  # ---------------- 产品与价格 ----------------
+  - name: products
+    label: 产品与价格
+    type: file
+    path: data/products.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: 编号（链接用，不要改）
+        type: string
+        required: true
+        pattern:
+          regex: '^[a-z0-9-]+$'
+          message: 只能用小写字母、数字和短横线
+      - name: en
+        label: 名称（英文）
+        type: string
+        required: true
+      - name: sub
+        label: 副标题（英文）
+        type: string
+      - name: status
+        label: 库存状态
+        type: select
+        options:
+          values:
+            - name: in
+              label: 现货 · IN STOCK
+            - name: out
+              label: 缺货 · RESTOCKING
+      - name: ref
+        label: 日本零售参考价（日元，只填数字）
+        type: number
+      - name: color
+        label: 色块颜色（缺货卡片用，如 #5FC6B4）
+        type: string
+      - name: taste
+        label: 口味描述（英文，详情页显示）
+        type: text
+      - name: unit
+        label: 规格说明（英文）
+        type: string
+      - name: cardImage
+        label: 列表卡片图
+        type: image
+        options:
+          categories: [image]
+      - name: images
+        label: 详情页图片
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {cap}'
+        fields:
+          - name: src
+            label: 图片
+            type: image
+            options:
+              categories: [image]
+          - name: cap
+            label: 图片说明（英文）
+            type: string
+
+  # ---------------- 设备 ----------------
+  - name: devices
+    label: 设备
+    type: file
+    path: data/devices.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: 编号（不要改）
+        type: string
+        required: true
+      - name: name
+        label: 型号全名
+        type: string
+        required: true
+      - name: eyebrow
+        label: 小标题（如 ILUMA i PRIME）
+        type: string
+      - name: tagline
+        label: 一句话卖点
+        type: string
+      - name: desc
+        label: 描述（英文）
+        type: text
+      - name: img
+        label: 产品图
+        type: image
+        options:
+          categories: [image]
+      - name: specs
+        label: 参数
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{k} · {v}'
+        fields:
+          - name: k
+            label: 参数名
+            type: string
+          - name: v
+            label: 参数值
+            type: string
+
+  # ---------------- 站点设置 ----------------
+  - name: site
+    label: 站点设置
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: brand
+        label: 品牌名
+        type: string
+      - name: email
+        label: 邮箱
+        type: string
+      - name: whatsapp
+        label: WhatsApp 链接（含国家码，如 https://wa.me/819012345678）
+        type: string
+      - name: phone
+        label: 页面上显示的 WhatsApp 号码
+        type: string
+      - name: facebook
+        label: Facebook 链接
+        type: string
+      - name: announce
+        label: 顶部滚动条文字
+        type: string
+        list: true
+      - name: stats
+        label: 首页四个数字
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{value} · {label}'
+        fields:
+          - name: value
+            label: 数字
+            type: string
+          - name: label
+            label: 说明
+            type: string
+      - name: refNote
+        label: 参考价后缀（如 JPY / PACK · REF.）
+        type: string
+      - name: currency
+        label: 币种（如 JPY）
+        type: string
+      - name: moq
+        label: 最小起订量说明
+        type: string
+      - name: lead
+        label: 交期说明
+        type: string
