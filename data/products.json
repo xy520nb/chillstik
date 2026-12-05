@@ -2,12 +2,12 @@
   {
     "id": "regular",
     "en": "Regular",
-    "sub": "Original blend",
-    "color": "#2C4A8C",
+    "sub": "Original blend.",
     "status": "in",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
+    "color": "#2C4A8C",
     "taste": "Traditional baked tobacco, full-bodied with a firm throat hit and a cocoa-nut finish. The most consistent repeat-purchase line.",
+    "unit": "20 sticks / pack · 10 packs / carton",
     "cardImage": "/media/carton-regular.jpg",
     "images": [
       {
@@ -36,11 +36,11 @@
     "id": "mint",
     "en": "Mint",
     "sub": "Cool peppermint",
-    "color": "#5FC6B4",
     "status": "in",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
+    "color": "#5FC6B4",
     "taste": "Clean peppermint with restrained sweetness and a mid-to-high cooling level; the palate finishes dry. A staple for summer and after-meal use.",
+    "unit": "20 sticks / pack · 10 packs / carton",
     "cardImage": "/media/carton-mint.jpg",
     "images": [
       {
@@ -69,11 +69,11 @@
     "id": "yellow",
     "en": "Yellow Menthol",
     "sub": "Lemon menthol",
-    "color": "#9FC13A",
     "status": "in",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
+    "color": "#9FC13A",
     "taste": "Lemon-citrus menthol: bright fruit on the opening, cooling through the middle, sweeter than Mint. Built for buyers who want a light, fresh profile.",
+    "unit": "20 sticks / pack · 10 packs / carton",
     "cardImage": "/media/carton-yellow.jpg",
     "images": [
       {
@@ -102,11 +102,11 @@
     "id": "tropical",
     "en": "Tropical Menthol",
     "sub": "Mango & passion fruit",
-    "color": "#E08A3C",
     "status": "in",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
+    "color": "#E08A3C",
     "taste": "Mango and passion fruit over a menthol base. The most distinctive flavour in the line, with high aroma intensity and a clean finish.",
+    "unit": "20 sticks / pack · 10 packs / carton",
     "cardImage": "/media/carton-tropical.jpg",
     "images": [
       {
@@ -135,11 +135,11 @@
     "id": "purple",
     "en": "Purple Menthol",
     "sub": "Grape & berry",
-    "color": "#7A5AA8",
     "status": "in",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
+    "color": "#7A5AA8",
     "taste": "Grape and berry with a soft cooling finish and medium sweetness. Well received by female and first-time adult buyers.",
+    "unit": "20 sticks / pack · 10 packs / carton",
     "cardImage": "/media/carton-purple.jpg",
     "images": [
       {
@@ -168,165 +168,135 @@
     "id": "bronze",
     "en": "Bronze",
     "sub": "Roasted blend",
-    "color": "#8A6A4F",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#8A6A4F",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "blue",
     "en": "Blue",
     "sub": "Blueberry",
-    "color": "#3C62A8",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#3C62A8",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "green",
     "en": "Green",
     "sub": "Lime",
-    "color": "#5E9A57",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#5E9A57",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "sienna",
     "en": "Sienna",
     "sub": "Sienna leaf",
-    "color": "#A05C3B",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#A05C3B",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "amber",
     "en": "Amber",
     "sub": "Amber blend",
-    "color": "#B98A3E",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#B98A3E",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "silver",
     "en": "Silver",
     "sub": "Silver leaf",
-    "color": "#9C9A92",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#9C9A92",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "mauve",
     "en": "Mauve",
     "sub": "Mauve berry",
-    "color": "#9B7C93",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#9B7C93",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "ruby",
     "en": "Ruby",
     "sub": "Red berry",
-    "color": "#9B3A46",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#9B3A46",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "black-purple",
     "en": "Black Purple",
     "sub": "Deep grape",
-    "color": "#3E2C4A",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#3E2C4A",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "black-green",
     "en": "Black Green",
     "sub": "Deep mint",
-    "color": "#2F4238",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#2F4238",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "black-blue",
     "en": "Black Blue",
     "sub": "Deep berry",
-    "color": "#24344C",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#24344C",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "black-menthol",
     "en": "Black Menthol",
     "sub": "Extra cooling",
-    "color": "#20262A",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#20262A",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "bright-wave",
     "en": "Bright Wave",
     "sub": "Fresh wave",
-    "color": "#4E8FA6",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#4E8FA6",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "oasis-pearl",
     "en": "Oasis Pearl",
     "sub": "Green oasis",
-    "color": "#6E9E86",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#6E9E86",
+    "unit": "20 sticks / pack · 10 packs / carton"
   },
   {
     "id": "menthol",
     "en": "Menthol",
     "sub": "Classic menthol",
-    "color": "#75B4A6",
     "status": "out",
     "ref": 650,
-    "unit": "20 sticks / pack · 10 packs / carton",
-    "cardImage": "",
-    "images": []
+    "color": "#75B4A6",
+    "unit": "20 sticks / pack · 10 packs / carton"
   }
 ]
